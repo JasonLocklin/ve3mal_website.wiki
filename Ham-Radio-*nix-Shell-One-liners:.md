@@ -10,9 +10,9 @@ This uses ntfy.sh for push notifications -you will need to create a "topic" on t
 
 
 Explanation:
-# tail -f ... -Watches the ALL.TXT files for new decodes, check that that location is correct for your settup
-# grep -f frenz --line-buffered  -This filters to only use lines containing your "Friends" and sends the results, line by line, to awk
-# awk ... -This checks that the "Friend" is actually in the decode column (not someone calling your friend), reformats the line to something very short, and uses curl to post the text to ntfy.sh.
+* tail -f ... -Watches the ALL.TXT files for new decodes, check that that location is correct for your settup
+* grep -f frenz --line-buffered  -This filters to only use lines containing your "Friends" and sends the results, line by line, to awk
+* awk ... -This checks that the "Friend" is actually in the decode column (not someone calling your friend), reformats the line to something very short, and uses curl to post the text to ntfy.sh.
 
 ntfy is free and works very well on both on phones and computers.
 
